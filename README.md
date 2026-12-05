@@ -35,31 +35,53 @@ Arch Linux · Wayland · Hyprland (Lua) · Wallust · GPL-3.0
 
 ## 屏幕截图
 
-> 以下截图来自日常使用环境，未做额外美化。
+> 全部截图取自日常使用环境，未经额外美化。
 
-### Android Studio
+<div align="center">
 
-<img width="1896" height="1016" alt="android" src="https://github.com/user-attachments/assets/c9576a59-6fef-4066-a88a-cd968d405c99" />
+**Android Studio** · 主力开发环境
 
-### kitty
+<img src="https://github.com/user-attachments/assets/c9576a59-6fef-4066-a88a-cd968d405c99" width="100%" alt="ArchConfig 的 Android Studio 界面">
 
-![freecompress-kitty](https://github.com/user-attachments/assets/833f53f1-bf95-4fd0-b753-169e3deb004f)
+</div>
 
-### linuxqq
+<br />
 
-![freecompress-linuxqq](https://github.com/user-attachments/assets/8b0ddb4d-2292-4ac9-9c00-c5790a92b8be)
-
-### swaync
-
-![freecompress-swaync](https://github.com/user-attachments/assets/4ecd40bd-9914-4783-98ba-5bf370a39904)
-
-### vscode
-
-![freecompress-vscode](https://github.com/user-attachments/assets/ec4e8a75-728a-47a5-8e17-1cc8439130b9)
-
-### neovim
-
-![neovim](https://github.com/user-attachments/assets/d63aa98c-baad-4360-962f-23e935ebbc11)
+<div align="center">
+<table>
+<tr>
+<td align="center" width="50%">
+<img src="https://github.com/user-attachments/assets/833f53f1-bf95-4fd0-b753-169e3deb004f" width="100%" alt="ArchConfig 的 Kitty 终端界面">
+<br />
+<sub><b>Kitty</b> · GPU 加速终端</sub>
+</td>
+<td align="center" width="50%">
+<img src="https://github.com/user-attachments/assets/8b0ddb4d-2292-4ac9-9c00-c5790a92b8be" width="100%" alt="ArchConfig 的 LinuxQQ 界面">
+<br />
+<sub><b>LinuxQQ</b> · Wayland 原生客户端</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<img src="https://github.com/user-attachments/assets/4ecd40bd-9914-4783-98ba-5bf370a39904" width="100%" alt="ArchConfig 的 SwayNC 通知中心">
+<br />
+<sub><b>SwayNC</b> · 通知中心</sub>
+</td>
+<td align="center" width="50%">
+<img src="https://github.com/user-attachments/assets/ec4e8a75-728a-47a5-8e17-1cc8439130b9" width="100%" alt="ArchConfig 的 VS Code 界面">
+<br />
+<sub><b>VS Code</b> · 日常编辑器</sub>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+<img src="https://github.com/user-attachments/assets/d63aa98c-baad-4360-962f-23e935ebbc11" width="100%" alt="ArchConfig 的 Neovim 界面">
+<br />
+<sub><b>Neovim</b> · 终端编辑器</sub>
+</td>
+</tr>
+</table>
+</div>
 
 <a id="stack"></a>
 
