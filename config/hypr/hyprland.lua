@@ -23,14 +23,14 @@ hl.monitor({ output = "", mode = "preferred", position = "auto", scale = 1.25, m
 
 hl.on("monitor.added", function(m) 
     if m.name == "HDMI-A-1" then
-        hl.monitor({ output = "", mode = "preferred", position = "auto", scale = 2.0, mirror = "HDMI-A-1" }) 
+        hl.monitor({ output = "", mode = "preferred", position = "auto", scale = 2.0 }) 
         hl.exec_cmd('PIC=$(find "$HOME"/Pictures/wallpapers -type f | shuf -n 1); [ -n "$PIC" ] && awww img "$PIC" --transition-fps 60 --transition-type any --transition-duration 2')
     end 
 end)
 
 hl.on("monitor.removed", function(m) 
     if m.name == "HDMI-A-1" then 
-        hl.monitor({ output = "", mode = "preferred", position = "auto", scale = 1.25, mirror = "HDMI-A-1" }) 
+        hl.monitor({ output = "", mode = "preferred", position = "auto", scale = 1.25 }) 
         hl.exec_cmd('PIC=$(find "$HOME"/Pictures/wallpapers -type f | shuf -n 1); [ -n "$PIC" ] && awww img "$PIC" --transition-fps 60 --transition-type any --transition-duration 2')
     end 
 end)
@@ -42,7 +42,7 @@ end)
 
 hl.on("hyprland.start", function()
     hl.exec_cmd(scriptsDir .. "/Polkit.sh")    
-    hl.exec_cmd("kitty & waybar & nm-applet --indicator & swaync & ags & blueman-applet & hypridle & pypr")    
+    hl.exec_cmd("kitty & waybar & nm-applet --indicator & swaync & blueman-applet & hypridle & pypr")    
     hl.exec_cmd("fcitx5 -d")    
     hl.exec_cmd("wl-paste --type text --watch cliphist store & wl-paste --type image --watch cliphist store & wl-clip-persist --clipboard regular")
     hl.exec_cmd("awww-daemon --format xrgb")    

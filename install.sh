@@ -198,12 +198,14 @@ install_core_deps() {
         'otf-font-awesome'
         'eza'
         'scrcpy'
+        'wf-recorder'
         'bind'
+        'lsof'
         'ripgrep'
         'nodejs'
         'npm'
         'mariadb'
-        'jdk17-openjdk'
+        'jdk21-openjdk'
         'go'
         'maven'
         'uv'
@@ -282,6 +284,7 @@ install_core_deps() {
         'brightnessctl'
         'unzip'
         'git-lfs'
+        'git-filter-repo'
         'gnome-keyring'
         'usbutils'
         'fresh-editor-bin'
@@ -971,10 +974,6 @@ deployhome() {
         fi
     done
     
-    if [ -f "/usr/lib/office6/wpsoffice" ]; then
-        sudo chmod -x /usr/lib/office6/wpsoffice
-        success "已修复 wps office 关闭后仍留存问题"
-    fi
     
     if [ -f "$CURRENT_USER_HOME/dot_gtkrc-2.0" ]; then
         mv "$CURRENT_USER_HOME/dot_gtkrc-2.0" "$CURRENT_USER_HOME/.gtkrc-2.0"
